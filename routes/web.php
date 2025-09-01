@@ -31,4 +31,5 @@ Route::middleware(['admin'])->group(function () {
 
     // management
     Route::resource('/admin/users', \App\Http\Controllers\UserController::class);
+    Route::resource('/admin/categories', \App\Http\Controllers\CategoryController::class);
 });
