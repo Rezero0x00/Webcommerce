@@ -1,8 +1,6 @@
 
 <x-main>
-    @auth
-       <x-navbar />
-   @endauth
+  
     <h1 class="pt-16 pb-24 text-4xl font-semibold text-center">Categories</h1>
     <a href="dsadsad" class="p-2 ml-2 text-sm bg-white border border-gray-300 rounded-lg hover:bg-gray-100">+ Add Category</a>
     

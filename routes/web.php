@@ -22,10 +22,13 @@ Route::middleware(['auth'])->group(function () {
 });
 
 Route::middleware(['admin'])->group(function () {
- 
+
+    // umum
     Route::get("/admin",[AdminController::class, 'admin'])-> name('admin');
-    Route::get("/admin/users",[AdminController::class, 'users'])-> name('users');
+    // Route::get("/admin/users",[AdminController::class, 'users'])-> name('users');
     Route::get("/admin/categories",[AdminController::class, 'categories'])-> name('categories');
     Route::get("/admin/products",[AdminController::class, 'products'])-> name('products');
 
+    // management
+    Route::resource('/admin/users', \App\Http\Controllers\UserController::class);
 });

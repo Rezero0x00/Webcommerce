@@ -1,6 +1,7 @@
 
 <x-main>
-    @auth
-       <x-navbar />
-   @endauth
+  
+
+   @dd($products)
+   <p>{{ $products }}</p>
 </x-main>

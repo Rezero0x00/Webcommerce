@@ -3,15 +3,19 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Category; 
+use App\Models\Product;  
 
 class AdminController extends Controller
 {
     public function admin(){
-        return view('admin.admin');
+        return view('admin.admin',  [
+          'categories' => Category::all(),
+          'products' => Product::all()
+        ]);
     }
 
     public function users(){
-         return view('admin.users.index');
     }
 
     public function categories(){
