@@ -25,11 +25,9 @@ Route::middleware(['admin'])->group(function () {
 
     // umum
     Route::get("/admin",[AdminController::class, 'admin'])-> name('admin');
-    // Route::get("/admin/users",[AdminController::class, 'users'])-> name('users');
-    Route::get("/admin/categories",[AdminController::class, 'categories'])-> name('categories');
-    Route::get("/admin/products",[AdminController::class, 'products'])-> name('products');
 
     // management
     Route::resource('/admin/users', \App\Http\Controllers\UserController::class);
     Route::resource('/admin/categories', \App\Http\Controllers\CategoryController::class);
+    Route::resource('/admin/products', \App\Http\Controllers\ProductController::class);
 });

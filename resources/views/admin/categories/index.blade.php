@@ -13,7 +13,7 @@
         @foreach ($categories as $category)
             <div class="p-5 bg-white border border-gray-200 rounded-lg shadow-md">
                 <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900">{{ $category->name }}</h5>
-                <p class="mb-3 text-gray-700">{{ $category->email }}</p>
+                <p class="mb-3 text-gray-700">{{ $category->slug }}</p>
 
                 <div class="flex items-center space-x-4">
                     <a href="{{ route('categories.edit', $category->id) }}" class="text-blue-600 hover:text-blue-800">Edit</a>

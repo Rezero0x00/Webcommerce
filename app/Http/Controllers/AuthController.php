@@ -48,9 +48,8 @@ class AuthController extends Controller
 
         if (Auth::attempt($credentials)) {
             $request->session()->regenerate();
-             return view('/', [
-                'user' => Auth::user()
-            ]);
+            return redirect()->route('home')->with('success', 'Registrasi berhasil!');
+
         }
 
         return redirect()->route('login')->with('success', 'Registrasi berhasil!');

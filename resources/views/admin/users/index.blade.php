@@ -6,7 +6,6 @@
            + Add User
         </a>
     </div>
-      
 
     <!-- Grid untuk card -->
     <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2 xl:grid-cols-3 px-5">
@@ -30,4 +29,5 @@
             </div>
         @endforeach
     </div>
+
 </x-main>
